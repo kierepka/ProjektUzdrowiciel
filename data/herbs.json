@@ -1,0 +1,59 @@
+{
+  "herbs": [
+    {
+      "id": "chamomile",
+      "name": "Chamomile",
+      "category": "herb",
+      "description": "Chamomile (Matricaria chamomilla) is a gentle flowering herb with a long history of traditional use for relaxation, digestive support, and mild inflammation. Its daisy-like flowers carry a mild apple-like scent.",
+      "uses": ["Calming nervous tension", "Soothing digestive discomfort", "Supporting sleep", "Reducing mild skin irritation"],
+      "preparation": "Steep 1–2 teaspoons of dried chamomile flowers in hot (not boiling) water for 5–10 minutes. Strain and drink up to three cups daily.",
+      "safety_notes": "Generally considered safe for most adults when used in moderate amounts. Avoid very large doses.",
+      "contraindications": ["Known allergy to plants in the Asteraceae family (ragweed, chrysanthemums)", "Pregnancy in large medicinal doses — consult a healthcare provider"],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. Always consult a qualified healthcare provider before using herbs for health purposes."
+    },
+    {
+      "id": "lemon_balm",
+      "name": "Lemon Balm",
+      "category": "herb",
+      "description": "Lemon balm (Melissa officinalis) is a lemon-scented herb in the mint family. Traditionally used to ease anxiety, improve mood, and support restful sleep, it has a mild and pleasant flavour.",
+      "uses": ["Reducing anxiety and stress", "Improving sleep quality", "Easing digestive upset linked to stress", "Supporting cognitive calm"],
+      "preparation": "Use 1–2 teaspoons of dried leaf per cup of hot water, steep for 10 minutes. Can also be used fresh. Combine with chamomile for a relaxing blend.",
+      "safety_notes": "Well tolerated by most people. May cause drowsiness; avoid driving after large doses. May interact with sedative medications.",
+      "contraindications": ["Thyroid conditions — some evidence suggests it may affect thyroid hormone activity", "Use with caution alongside sedative or thyroid medications"],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. Always consult a qualified healthcare provider before using herbs for health purposes."
+    },
+    {
+      "id": "elderberry",
+      "name": "Elderberry",
+      "category": "herb",
+      "description": "Elderberry (Sambucus nigra) produces dark purple berries rich in antioxidants and flavonoids. Used traditionally in Europe for centuries to support immune health and recovery from colds.",
+      "uses": ["Supporting immune function", "Reducing duration of cold and flu symptoms", "Providing antioxidant compounds", "Making immune-supporting syrups and teas"],
+      "preparation": "Dried berries are simmered in water for 20–30 minutes to make a tea or syrup base. Never consume raw elderberries — they must be cooked to neutralise compounds that can cause nausea.",
+      "safety_notes": "Cook thoroughly before use. Store-bought elderberry products are typically safe. Raw or unripe berries, leaves, and bark contain cyanogenic glycosides and should NOT be consumed.",
+      "contraindications": ["Autoimmune conditions — elderberry may stimulate immune activity", "Immunosuppressant medications — consult a healthcare provider"],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. Always consult a qualified healthcare provider before using herbs for health purposes."
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "category": "herb",
+      "description": "Lavender (Lavandula angustifolia) is widely recognised for its calming fragrance. Used in aromatherapy and as a gentle tea, it is traditionally associated with reducing anxiety, supporting sleep, and easing tension headaches.",
+      "uses": ["Aromatherapy for relaxation", "Gentle sleep support as a tea", "Easing mild headaches", "Creating a calming environment"],
+      "preparation": "For tea: steep 1 teaspoon of dried lavender buds in hot water for 5 minutes. Strain well as large quantities can be bitter. Aromatherapy: add a few drops of essential oil to a diffuser.",
+      "safety_notes": "Culinary lavender in small amounts is safe. Lavender essential oil should not be ingested. Avoid high doses internally.",
+      "contraindications": ["Pregnancy in large amounts — avoid high internal doses", "Hormone-sensitive conditions — lavender has mild estrogenic properties in some research"],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. Always consult a qualified healthcare provider before using herbs for health purposes."
+    },
+    {
+      "id": "peppermint",
+      "name": "Peppermint",
+      "category": "herb",
+      "description": "Peppermint (Mentha × piperita) is a hybrid mint plant valued for its cooling menthol content. Widely used for digestive issues, tension headaches, and as a refreshing beverage with genuine evidence supporting some of its traditional uses.",
+      "uses": ["Relieving indigestion and bloating", "Soothing tension headaches when applied topically (diluted)", "Clearing nasal congestion via steam inhalation", "Freshening breath"],
+      "preparation": "Tea: steep 1–2 teaspoons of dried peppermint leaves for 10 minutes. For headache relief, dilute peppermint essential oil in a carrier oil and apply to temples.",
+      "safety_notes": "Generally safe as a tea. Peppermint oil should be diluted before topical use. Keep essential oil away from eyes and away from the faces of young children.",
+      "contraindications": ["Gastroesophageal reflux disease (GERD) — peppermint may relax the lower oesophageal sphincter and worsen reflux", "Peppermint oil capsules: use enteric-coated forms only under guidance"],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. Always consult a qualified healthcare provider before using herbs for health purposes."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "regions": [
+    {
+      "id": "valley_of_immunity",
+      "name": "Valley of Immunity",
+      "description": "A once-vibrant valley where the community's collective vitality flourished. Ancient orchards and herb gardens filled the air with healing scents. Now the valley struggles as old wisdom about immune health has been forgotten.",
+      "theme": "immunity",
+      "required_restoration": 1.0,
+      "crisis_description": "The valley's immune knowledge has eroded. Residents fall ill more easily and recover more slowly. The old herb gardens lie untended and the community has lost confidence in its own resilience."
+    },
+    {
+      "id": "forest_of_calm_breath",
+      "name": "Forest of Calm Breath",
+      "description": "A dense, ancient forest where the trees themselves seem to breathe in slow, deliberate rhythms. This place was once a sanctuary for those seeking restoration of the nervous system and the art of breathing.",
+      "theme": "breath",
+      "required_restoration": 1.0,
+      "crisis_description": "The forest has grown chaotic — paths are tangled, the air feels tense, and the old breathing practices have been abandoned. Visitors leave more anxious than when they arrived, having lost the thread of stillness."
+    },
+    {
+      "id": "gardens_of_recovery",
+      "name": "Gardens of Recovery",
+      "description": "Terraced gardens once dedicated to the knowledge of healing food and restoration after illness or exertion. The soil here has remarkable properties that mirror the body's own capacity to repair itself.",
+      "theme": "recovery",
+      "required_restoration": 1.0,
+      "crisis_description": "The gardens are overgrown and the knowledge of recovery nutrition has faded. People push through exhaustion without replenishing, and the connection between food and healing has been severed."
+    },
+    {
+      "id": "marsh_of_exhaustion",
+      "name": "Marsh of Exhaustion",
+      "description": "A heavy, waterlogged place that embodies the experience of chronic fatigue and burnout. The marsh was once a place of transformation — where exhaustion was composted into sustainable energy — but that alchemy has been lost.",
+      "theme": "energy",
+      "required_restoration": 1.0,
+      "crisis_description": "The marsh has become a trap. Those who enter are weighed down by exhaustion and cannot find their way through. The old knowledge of sustainable energy — rest, nourishment, pacing — has sunk beneath the murk."
+    },
+    {
+      "id": "archive_of_herbal_knowledge",
+      "name": "Archive of Herbal Knowledge",
+      "description": "A grand but crumbling library built into a hillside, its shelves once overflowing with carefully catalogued knowledge about medicinal plants. Herbalists from across the region came here to learn and contribute.",
+      "theme": "herbs",
+      "required_restoration": 1.0,
+      "crisis_description": "The archive has fallen into disrepair. Many records are damaged or missing, and the remaining knowledge is scattered and inaccessible. The tradition of careful, evidence-grounded herb use has given way to confusion."
+    },
+    {
+      "id": "broken_fields_of_nutrition",
+      "name": "Broken Fields of Nutrition",
+      "description": "Vast agricultural fields that once produced a diverse range of nourishing foods. The landscape here mirrors the community's relationship with food — complex, shaped by history, and in need of thoughtful cultivation.",
+      "theme": "nutrition",
+      "required_restoration": 1.0,
+      "crisis_description": "The fields have been reduced to monocultures. Nutritional diversity has collapsed, and the practical knowledge of balanced eating has been replaced by confusion and conflicting messages. The soil — like many diets — has lost its richness."
+    }
+  ]
+}

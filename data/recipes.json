@@ -1,0 +1,93 @@
+{
+  "recipes": [
+    {
+      "id": "chamomile_tea",
+      "name": "Chamomile Tea",
+      "description": "A gentle, calming tea brewed from dried chamomile flowers. One of the oldest and most widely used herbal preparations, valued for its mild sedative and digestive properties.",
+      "ingredients": [
+        {"ingredient_id": "chamomile_flowers", "amount": 2},
+        {"ingredient_id": "clean_water", "amount": 1}
+      ],
+      "result_item": "chamomile_tea",
+      "result_amount": 1,
+      "crafting_time": 2.0,
+      "knowledge_entry": "chamomile",
+      "restoration_value": 0.05
+    },
+    {
+      "id": "elderberry_syrup",
+      "name": "Elderberry Syrup",
+      "description": "A traditional immune-supporting syrup made from cooked elderberries and honey. The cooking process is essential — raw elderberries should never be consumed.",
+      "ingredients": [
+        {"ingredient_id": "dried_elderberries", "amount": 3},
+        {"ingredient_id": "raw_honey", "amount": 2},
+        {"ingredient_id": "clean_water", "amount": 2}
+      ],
+      "result_item": "elderberry_syrup",
+      "result_amount": 2,
+      "crafting_time": 5.0,
+      "knowledge_entry": "elderberry",
+      "restoration_value": 0.08
+    },
+    {
+      "id": "calming_blend_tea",
+      "name": "Calming Blend Tea",
+      "description": "A soothing combination of lemon balm and lavender, traditionally used to ease tension and support restful sleep. The blend has a floral, slightly citrusy flavour.",
+      "ingredients": [
+        {"ingredient_id": "lemon_balm_leaf", "amount": 2},
+        {"ingredient_id": "dried_lavender", "amount": 1},
+        {"ingredient_id": "clean_water", "amount": 1}
+      ],
+      "result_item": "calming_blend_tea",
+      "result_amount": 1,
+      "crafting_time": 2.5,
+      "knowledge_entry": "lemon_balm",
+      "restoration_value": 0.07
+    },
+    {
+      "id": "peppermint_digestive_tea",
+      "name": "Peppermint Digestive Tea",
+      "description": "A refreshing, cooling tea made from dried peppermint leaves. Valued for its ability to ease digestive discomfort, reduce bloating, and support post-meal wellbeing.",
+      "ingredients": [
+        {"ingredient_id": "dried_peppermint", "amount": 2},
+        {"ingredient_id": "clean_water", "amount": 1}
+      ],
+      "result_item": "peppermint_tea",
+      "result_amount": 1,
+      "crafting_time": 2.0,
+      "knowledge_entry": "peppermint",
+      "restoration_value": 0.04
+    },
+    {
+      "id": "recovery_broth",
+      "name": "Recovery Broth",
+      "description": "A nourishing broth rich in minerals and easy to digest, suitable for recovery after illness or physical exertion. Combines vegetables and herbs for a warming, restorative drink.",
+      "ingredients": [
+        {"ingredient_id": "root_vegetables", "amount": 2},
+        {"ingredient_id": "dried_herbs_bundle", "amount": 1},
+        {"ingredient_id": "clean_water", "amount": 3},
+        {"ingredient_id": "sea_salt", "amount": 1}
+      ],
+      "result_item": "recovery_broth",
+      "result_amount": 2,
+      "crafting_time": 8.0,
+      "knowledge_entry": "recovery_foods",
+      "restoration_value": 0.10
+    },
+    {
+      "id": "sleep_support_tea",
+      "name": "Sleep Support Tea",
+      "description": "A gentle evening tea blending chamomile and lemon balm to support relaxation before sleep. Best enjoyed 30–60 minutes before bedtime as part of a calming routine.",
+      "ingredients": [
+        {"ingredient_id": "chamomile_flowers", "amount": 1},
+        {"ingredient_id": "lemon_balm_leaf", "amount": 1},
+        {"ingredient_id": "clean_water", "amount": 1}
+      ],
+      "result_item": "sleep_support_tea",
+      "result_amount": 1,
+      "crafting_time": 2.0,
+      "knowledge_entry": "sleep_hygiene",
+      "restoration_value": 0.06
+    }
+  ]
+}
