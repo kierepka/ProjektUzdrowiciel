@@ -14,10 +14,12 @@ signal dialogue_ended(npc_name: String)
 
 var current_dialogue_index: int = 0
 var _is_in_dialogue: bool = false
+var _current_line: String = ""
 
 
 # Call this from the player's interaction code (e.g. pressing an action key
 # while overlapping the NPC's interaction area).
+# After each call, retrieve the displayed line with get_current_line().
 func interact() -> void:
 	if not _is_in_dialogue:
 		_is_in_dialogue = true
@@ -33,14 +35,14 @@ func interact() -> void:
 		_end_dialogue()
 		return
 
-	# Advance after the caller has read the current line via get_current_line().
+	# Store the current line before advancing the index so get_current_line()
+	# always returns the line that was just presented to the player.
+	_current_line = dialogue_lines[current_dialogue_index]
 	current_dialogue_index += 1
 
 
 func get_current_line() -> String:
-	if dialogue_lines.is_empty() or current_dialogue_index >= dialogue_lines.size():
-		return ""
-	return dialogue_lines[current_dialogue_index]
+	return _current_line
 
 
 func _end_dialogue() -> void:

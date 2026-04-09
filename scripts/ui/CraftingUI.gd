@@ -6,7 +6,7 @@ var _crafting_system: Node = null
 var _player: Node = null
 
 
-func initialise(crafting_system: Node, player: Node) -> void:
+func initialize(crafting_system: Node, player: Node) -> void:
 	_crafting_system = crafting_system
 	_player = player
 	_refresh_recipe_list()

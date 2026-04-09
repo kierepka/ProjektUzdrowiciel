@@ -63,7 +63,7 @@ func _populate_list() -> void:
 
 func _on_entry_selected(entry: Dictionary) -> void:
 	var title_label := get_node_or_null("DetailPanel/TitleLabel") as Label
-	var desc_label  := get_node_or_null("DetailPanel/DescriptionLabel") as Label
+	var desc_label := get_node_or_null("DetailPanel/DescriptionLabel") as Label
 	var note_label  := get_node_or_null("DetailPanel/NoteLabel") as Label
 	if title_label:
 		title_label.text = entry.get("name", "")
