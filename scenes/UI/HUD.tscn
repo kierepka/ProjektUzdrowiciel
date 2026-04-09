@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://bxhud001"]
+
+[ext_resource type="Script" path="res://scripts/ui/HUD.gd" id="1_hud001"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud001")
+
+[node name="RestorationLabel" type="Label" parent="."]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 300.0
+offset_bottom = 36.0
+text = "Restoration: 0%"
+
+[node name="RestorationBar" type="ProgressBar" parent="."]
+offset_left = 10.0
+offset_top = 40.0
+offset_right = 300.0
+offset_bottom = 60.0
+max_value = 100.0
+value = 0.0
+
+[node name="IntentionLabel" type="Label" parent="."]
+offset_left = 10.0
+offset_top = 65.0
+offset_right = 600.0
+offset_bottom = 91.0
+text = "Intention: "

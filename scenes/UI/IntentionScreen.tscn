@@ -1,0 +1,40 @@
+[gd_scene load_steps=2 format=3 uid="uid://bxintent001"]
+
+[ext_resource type="Script" path="res://scripts/ui/IntentionScreenUI.gd" id="1_intent001"]
+
+[node name="IntentionScreen" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_intent001")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_left = 100.0
+offset_top = 60.0
+offset_right = 700.0
+offset_bottom = 640.0
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer"]
+text = "What is your intention for today?"
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+
+[node name="SubtitleLabel" type="Label" parent="VBoxContainer"]
+text = "Choose a prompt or write your own:"
+autowrap_mode = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 260)
+
+[node name="PromptList" type="VBoxContainer" parent="VBoxContainer/ScrollContainer"]
+size_flags_horizontal = 3
+
+[node name="CustomIntentionBox" type="LineEdit" parent="VBoxContainer"]
+placeholder_text = "Or write your own intention..."
+
+[node name="PreviewLabel" type="Label" parent="VBoxContainer"]
+text = ""
+autowrap_mode = 3
+modulate = Color(0.3, 0.7, 0.4, 1)
+
+[node name="ConfirmButton" type="Button" parent="VBoxContainer"]
+text = "Begin with this intention"

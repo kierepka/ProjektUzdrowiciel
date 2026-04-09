@@ -1,0 +1,88 @@
+{
+  "wellbeing": [
+    {
+      "id": "sleep_hygiene",
+      "name": "Sleep Hygiene",
+      "category": "wellbeing",
+      "description": "Sleep hygiene refers to a set of behavioural and environmental practices that promote consistent, restorative sleep. Quality sleep is foundational to physical repair, emotional regulation, immune function, and cognitive performance.",
+      "practices": [
+        "Maintain a consistent sleep and wake time — even on weekends",
+        "Create a dark, cool, quiet sleep environment (16–18°C is often recommended)",
+        "Avoid screens emitting blue light for at least 1 hour before bed",
+        "Establish a calming pre-sleep routine: reading, gentle stretching, warm bath",
+        "Reserve the bed primarily for sleep — avoid working or watching media in bed",
+        "Avoid caffeine after midday and alcohol in the evening",
+        "Get natural daylight exposure in the morning to regulate your circadian rhythm",
+        "If you cannot sleep after 20 minutes, get up and do something calm until sleepy"
+      ],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. Persistent sleep difficulties — including insomnia, sleep apnoea, or excessive daytime sleepiness — should be evaluated by a healthcare provider."
+    },
+    {
+      "id": "stress_regulation",
+      "name": "Stress Regulation",
+      "category": "wellbeing",
+      "description": "Stress is the body's natural response to perceived threats or demands. Short-term stress can be adaptive, but chronic, unmanaged stress contributes to a wide range of physical and mental health problems. Developing skills to regulate stress is one of the most valuable investments in long-term health.",
+      "practices": [
+        "Identify your personal stress signals — physical tension, irritability, sleep disruption",
+        "Use slow, deep breathing as an immediate physiological downregulation tool",
+        "Regular physical movement is one of the most well-evidenced stress regulators",
+        "Social connection and talking to trusted people reduces the burden of stress",
+        "Limit news and social media consumption, especially before sleep",
+        "Set realistic boundaries and practise saying no when overloaded",
+        "Use writing or journaling to externalise and process difficult thoughts",
+        "Distinguish between what you can and cannot control — focus energy on the former"
+      ],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. If stress is significantly affecting your daily life or mental health, please speak with a qualified mental health professional."
+    },
+    {
+      "id": "breathing_practice",
+      "name": "Breathing Practice",
+      "category": "wellbeing",
+      "description": "Conscious breathing is one of the most accessible and evidence-supported tools for influencing the autonomic nervous system. Slow, diaphragmatic breathing activates the parasympathetic ('rest and digest') state, reducing heart rate, lowering cortisol, and promoting calm.",
+      "practices": [
+        "Box breathing (4-4-4-4): inhale 4 counts, hold 4, exhale 4, hold 4 — repeat 4–6 cycles",
+        "4-7-8 breathing: inhale 4, hold 7, exhale slowly for 8 — helpful before sleep",
+        "Diaphragmatic breathing: breathe into the belly, not just the chest",
+        "Coherent breathing: inhale and exhale for 5 seconds each — around 6 breaths per minute",
+        "Practise 5–10 minutes of intentional breathing daily, ideally at the same time",
+        "Use breath as an anchor to return to the present moment when overwhelmed",
+        "Nasal breathing is generally preferable to mouth breathing for daily activity"
+      ],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. People with respiratory conditions should consult a healthcare provider before beginning intensive breathing practices."
+    },
+    {
+      "id": "movement_routine",
+      "name": "Movement Routine",
+      "category": "wellbeing",
+      "description": "Regular physical movement is one of the most comprehensively evidenced health interventions available. It improves cardiovascular health, mental health, sleep, immune function, cognitive performance, and longevity. The best routine is one that is sustainable and enjoyable.",
+      "practices": [
+        "Aim for at least 150 minutes of moderate-intensity movement per week (e.g. brisk walking)",
+        "Include 2 sessions of strength or resistance exercise per week",
+        "Break up prolonged sitting — stand or move briefly every 30–60 minutes",
+        "Choose activities you genuinely enjoy to support long-term consistency",
+        "Start small and build gradually — ten minutes daily is far better than nothing",
+        "Include flexibility and mobility work (stretching, yoga) to support joint health",
+        "Walking in natural environments (green and blue spaces) has additional mental health benefits",
+        "Rest and recovery are part of the routine — not the absence of one"
+      ],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. Before starting a new exercise programme, particularly with existing health conditions, consult a healthcare provider."
+    },
+    {
+      "id": "mindful_attention",
+      "name": "Mindful Attention",
+      "category": "wellbeing",
+      "description": "Mindful attention is the practice of intentionally directing awareness to present-moment experience — thoughts, sensations, emotions — without judgment. It is a trainable skill with robust evidence for reducing anxiety, improving emotional regulation, and increasing overall life satisfaction.",
+      "practices": [
+        "Begin with short, formal practice: 5–10 minutes of sitting quietly and observing the breath",
+        "Use everyday activities as mindfulness anchors: eating, walking, washing dishes",
+        "When distracted, gently return attention without self-criticism — this IS the practice",
+        "Body scan: systematically bring awareness to each part of the body in turn",
+        "Mindful listening: give full attention to conversations without planning your response",
+        "Observe thoughts as passing events, not fixed truths — 'I notice I'm thinking...'",
+        "Use the 5-senses check-in: notice 5 things you see, 4 you hear, 3 you feel",
+        "Consistency matters more than duration — short daily practice outperforms occasional long sessions"
+      ],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. Mindfulness-based interventions for clinical conditions (e.g. depression, PTSD) should be guided by a trained practitioner."
+    }
+  ]
+}

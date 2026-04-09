@@ -1,0 +1,37 @@
+[gd_scene load_steps=2 format=3 uid="uid://bxcraft001"]
+
+[ext_resource type="Script" path="res://scripts/ui/CraftingUI.gd" id="1_craft001"]
+
+[node name="CraftingUI" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_craft001")
+
+[node name="PanelContainer" type="HBoxContainer" parent="."]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 800.0
+offset_bottom = 560.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="PanelContainer"]
+custom_minimum_size = Vector2(250, 0)
+
+[node name="RecipeList" type="VBoxContainer" parent="PanelContainer/ScrollContainer"]
+size_flags_horizontal = 3
+
+[node name="DetailPanel" type="VBoxContainer" parent="PanelContainer"]
+size_flags_horizontal = 3
+
+[node name="DescriptionLabel" type="Label" parent="PanelContainer/DetailPanel"]
+text = "Select a recipe to see details."
+autowrap_mode = 3
+
+[node name="CraftButton" type="Button" parent="PanelContainer/DetailPanel"]
+text = "Craft"
+
+[node name="FeedbackLabel" type="Label" parent="."]
+offset_left = 10.0
+offset_top = 565.0
+offset_right = 790.0
+offset_bottom = 591.0
+text = ""

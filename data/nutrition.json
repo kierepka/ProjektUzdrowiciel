@@ -1,0 +1,116 @@
+{
+  "nutrition": [
+    {
+      "id": "hydration",
+      "name": "Hydration",
+      "category": "nutrition",
+      "description": "Water makes up approximately 60% of the adult human body and is essential for virtually every physiological process — from regulating body temperature and transporting nutrients to flushing waste and supporting joint health.",
+      "benefits": [
+        "Supports kidney function and waste elimination",
+        "Maintains blood volume and cardiovascular efficiency",
+        "Lubricates joints and cushions organs",
+        "Regulates body temperature through perspiration",
+        "Improves cognitive performance and concentration",
+        "Reduces fatigue associated with mild dehydration"
+      ],
+      "practical_tips": [
+        "Aim for roughly 1.5–2.5 litres of fluid daily, adjusted for body size, activity and climate",
+        "Start your day with a glass of water before anything else",
+        "Carry a reusable water bottle as a visible cue to drink",
+        "Eat water-rich foods: cucumber, watermelon, oranges, soups",
+        "Check urine colour — pale yellow is a good sign of adequate hydration",
+        "Increase intake during exercise, hot weather, illness, or breastfeeding"
+      ],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. Individual fluid needs vary. Consult a healthcare provider for personalised guidance."
+    },
+    {
+      "id": "meal_balance",
+      "name": "Meal Balance",
+      "category": "nutrition",
+      "description": "A balanced meal provides the macronutrients (carbohydrates, proteins, fats) and micronutrients (vitamins, minerals) the body needs in appropriate proportions. Regular balanced meals support sustained energy, mood stability, and long-term health.",
+      "benefits": [
+        "Provides steady energy without extreme blood sugar spikes",
+        "Supports muscle repair and immune function through adequate protein",
+        "Supplies essential fatty acids for brain and heart health",
+        "Delivers fibre for digestive health and satiety",
+        "Reduces the risk of nutrient deficiencies",
+        "Promotes stable mood and concentration"
+      ],
+      "practical_tips": [
+        "Fill roughly half your plate with vegetables and fruit",
+        "Include a protein source at each meal (legumes, eggs, dairy, fish, meat, tofu)",
+        "Choose whole grains over refined grains where possible",
+        "Include healthy fats: avocado, nuts, seeds, olive oil",
+        "Eat mindfully — sit down, eat slowly, and pay attention to hunger and fullness signals",
+        "Avoid skipping meals, which can lead to overeating later"
+      ],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. Nutritional needs differ by age, health status, and activity level. Consult a registered dietitian for personalised advice."
+    },
+    {
+      "id": "recovery_foods",
+      "name": "Recovery Foods",
+      "category": "nutrition",
+      "description": "After physical exertion, illness, or periods of stress, the body has elevated needs for specific nutrients to repair tissue, restore energy stores, and support immune defence. Choosing recovery-focused foods can accelerate the return to wellbeing.",
+      "benefits": [
+        "Replenishes glycogen stores depleted during exercise or illness",
+        "Provides amino acids needed for muscle and tissue repair",
+        "Delivers antioxidants to counter oxidative stress",
+        "Supports immune function with vitamins C, D, zinc, and selenium",
+        "Reduces inflammation through omega-3 fatty acids and polyphenols"
+      ],
+      "practical_tips": [
+        "After exercise, eat a combination of carbohydrates and protein within 30–60 minutes",
+        "Include vitamin C-rich foods (citrus, bell peppers, kiwi) during and after illness",
+        "Bone broth or vegetable soups provide easily absorbed minerals and warmth",
+        "Oily fish (salmon, mackerel, sardines) provide omega-3s and vitamin D",
+        "Berries and leafy greens offer polyphenols that support cellular repair",
+        "Prioritise rest alongside nutrition — recovery is a whole-body process"
+      ],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. If recovering from significant illness or injury, work with a healthcare provider."
+    },
+    {
+      "id": "sleep_nutrition",
+      "name": "Sleep and Nutrition",
+      "category": "nutrition",
+      "description": "The relationship between food and sleep is bidirectional: what and when we eat affects sleep quality, and poor sleep disrupts hunger hormones and food choices. Certain nutrients and eating patterns can meaningfully support restful sleep.",
+      "benefits": [
+        "Tryptophan-rich foods support serotonin and melatonin production",
+        "Magnesium promotes muscle relaxation and deeper sleep",
+        "Complex carbohydrates help tryptophan cross the blood-brain barrier",
+        "Avoiding stimulants improves sleep onset and quality",
+        "Consistent meal timing supports the body's circadian rhythm"
+      ],
+      "practical_tips": [
+        "Avoid large meals within 2–3 hours of bedtime",
+        "A light evening snack combining carbohydrates and protein can be helpful (e.g. oatmeal with banana)",
+        "Limit caffeine after midday — it has a half-life of around 5–7 hours",
+        "Avoid alcohol as a sleep aid — it disrupts sleep architecture",
+        "Foods rich in magnesium: pumpkin seeds, leafy greens, almonds, dark chocolate",
+        "Tryptophan sources: turkey, eggs, dairy, pumpkin seeds, tofu"
+      ],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. Persistent sleep difficulties should be evaluated by a healthcare provider."
+    },
+    {
+      "id": "energy_foods",
+      "name": "Sustained Energy Foods",
+      "category": "nutrition",
+      "description": "Sustained energy throughout the day comes from food that releases glucose steadily rather than in sharp spikes. Understanding which foods and combinations promote stable energy can reduce fatigue, improve focus, and support physical performance.",
+      "benefits": [
+        "Stable blood glucose supports consistent cognitive function",
+        "Prevents the energy crashes that follow high-sugar, refined food intake",
+        "B vitamins from whole foods support cellular energy metabolism",
+        "Iron-rich foods prevent fatigue related to anaemia",
+        "Adequate calories prevent the body from breaking down muscle for fuel"
+      ],
+      "practical_tips": [
+        "Choose complex carbohydrates: oats, brown rice, lentils, sweet potato, quinoa",
+        "Pair carbohydrates with protein or fat to slow digestion and stabilise energy",
+        "Do not skip breakfast — it sets the metabolic tone for the morning",
+        "Snack on nuts, seeds, or fruit with nut butter rather than sugary processed foods",
+        "Iron-rich foods include legumes, red meat, spinach, tofu, and fortified cereals",
+        "B-vitamin sources: whole grains, eggs, dairy, leafy greens, nutritional yeast"
+      ],
+      "educational_note": "This information is for educational purposes only and is not a substitute for professional medical advice. Fatigue with no clear cause should be investigated by a healthcare provider."
+    }
+  ]
+}
